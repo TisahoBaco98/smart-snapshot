@@ -1,0 +1,2 @@
+# smart-snapshot
+just notes
